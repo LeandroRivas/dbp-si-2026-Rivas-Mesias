@@ -9,7 +9,7 @@
 ## Integrantes
 
 - Genner Leandro Rivas Romero - GitHub: LeandroRivas
-- [Nombre de tu compañero] - GitHub: [Usuario]
+- Mesias Zambrano Jhon Jairo - GitHub: Jhon-Mesias
 
 ## Proyectos de Rivas
 
@@ -63,5 +63,45 @@ Después ingresar a http://localhost:3000 desde el navegador.
 
 Para detener el servidor se utiliza Ctrl + C.
 
+Los proyectos se deben ejecutar por separado, ya que ambos
+utilizan el puerto 3000.
+## Proyectos de Mesias
+### Mi primer backend
+En este proyecto se creo un servidor con Node.js y Exprees en el que solo se hicieron tres rutas,
+la primera (Mensaje) muestra un mensaje desde el servidor,
+la segunda (practica) muestra mis nombres y la asignatura y
+la tercera (pratica 2) vuelve a mostrar lo mismo que el anterior pero en otro formato
+porque se uso el res.send en lugar del res.json
+### API de productos
+Es una página web sencilla conectada a un servidor con Node.js y Express para ver,
+ agregar, buscar y eliminar productos. 
+ En el servidor se validan los datos y el precio, 
+ y en la página se muestran los productos, se filtran por nombre y 
+ se elimina solo desde los resultados de búsqueda.
+
+## Cómo ejecutar los proyectos
+Para ejecutar los proyectos se necesita tener instalado Node.js.
+### Mi primer backend
+Entrar a la carpeta Mesias/mi-primer-backend y ejecutar:
+
+```bash
+npm install
+node server.js
+```
+
+Después ingresar a las siguientes rutas desde el navegador:
+- http://localhost:3000/mensaje
+- http://localhost:3000/practica
+- http://localhost:3000/practica2
+### API de productos
+Desde la raiz del repositorio compartido entrar a la carpeta Mesias/api-productos y ejecutar:
+
+```bash
+npm install
+node server.js
+```
+
+Después ingresar a http://localhost:3000 desde el navegador.
+Para detener el servidor se utiliza Ctrl + C.
 Los proyectos se deben ejecutar por separado, ya que ambos
 utilizan el puerto 3000.
