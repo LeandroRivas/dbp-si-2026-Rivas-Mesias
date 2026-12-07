@@ -14,6 +14,15 @@ app.get('/estudiante', (req, res) => {
         asignatura: 'Desarrollo Basado en Plataforma'
     });
 });
+
+app.get('/info', (req, res) => {
+    res.json({
+        proyecto: 'Mi primer backend',
+        asignatura: 'Desarrollo Basado en Plataforma',
+        estado: 'Activo'
+    });
+});
+
 app.listen(PORT, ()=>{
     console.log(`Servidor ejecutándose en
 http://localhost:${PORT}`);
