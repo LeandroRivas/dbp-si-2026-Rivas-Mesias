@@ -84,4 +84,9 @@ formulario.addEventListener('submit', async (e) => {
     cargarProductos();
 });
 
+document.getElementById('formBusqueda').addEventListener('submit', (e) => {
+    e.preventDefault();
+    buscarProductos();
+});
+
 cargarProductos();
