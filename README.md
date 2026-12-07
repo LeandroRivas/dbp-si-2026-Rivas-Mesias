@@ -37,7 +37,7 @@ Para ejecutar los proyectos se necesita tener instalado Node.js.
 
 ### Mi primer backend
 
-Entrar a la carpeta Rivas/mi-primer-backend y ejecutar:
+Entrar a la carpeta Rivas/clase10-mi-primer-backend y ejecutar:
 
 ```bash
 npm install
@@ -52,7 +52,7 @@ Después ingresar a las siguientes rutas desde el navegador:
 
 ### API de productos
 
-Entrar a la carpeta Rivas/api-productos y ejecutar:
+Entrar a la carpeta Rivas/clase11-api-productos y ejecutar:
 
 ```bash
 npm install
