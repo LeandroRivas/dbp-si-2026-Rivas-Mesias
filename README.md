@@ -82,7 +82,7 @@ Es una página web sencilla conectada a un servidor con Node.js y Express para v
 ## Cómo ejecutar los proyectos
 Para ejecutar los proyectos se necesita tener instalado Node.js.
 ### Mi primer backend
-Entrar a la carpeta Mesias/mi-primer-backend y ejecutar:
+Entrar a la carpeta Mesias/clase10-mi-primer-backend y ejecutar:
 
 ```bash
 npm install
@@ -94,7 +94,7 @@ Después ingresar a las siguientes rutas desde el navegador:
 - http://localhost:3000/practica
 - http://localhost:3000/practica2
 ### API de productos
-Desde la raiz del repositorio compartido entrar a la carpeta Mesias/api-productos y ejecutar:
+Desde la raiz del repositorio compartido entrar a la carpeta Mesias/clase11-api-productos y ejecutar:
 
 ```bash
 npm install
