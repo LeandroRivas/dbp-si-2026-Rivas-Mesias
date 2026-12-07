@@ -5,14 +5,12 @@ const PORT = 3000;
 app.use(express.json());
 // Publica los archivos de la carpeta public
 app.use(express.static('public'));
-// "Base de datos" temporal
 let productos = [
 { id: 1, nombre: 'Laptop', precio: 850 , categoria: 'Electrónica' },
 { id: 2, nombre: 'Mouse', precio: 15 , categoria: 'Electrónica' },
 { id: 3, nombre: 'Teclado', precio: 25 , categoria: 'Electrónica' }
 ];
 let siguienteId = 4;
-// Aquí se agregarán las rutas (Partes 2 a 4)
 // Listar todos los productos
 app.get('/productos', (req, res) => {
 res.json(productos);
@@ -75,7 +73,7 @@ return res.status(404)
 productos = productos.filter(p => p.id !== id);
 res.json({ mensaje: 'Producto eliminado' });
 });
-// Buscar productos por nombre (ej: GET /buscar?nombre=mouse)
+// Buscar productos por nombre 
 app.get('/buscar', (req, res) => {
   const { nombre } = req.query;
 

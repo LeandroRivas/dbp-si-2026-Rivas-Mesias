@@ -14,10 +14,15 @@ async function eliminarProducto(id) {
     alert(datos.error || 'Error al eliminar el producto');
     return;
   }
-  cargarProductos();
+  const terminoActual = buscarNombre.value.trim();
+  if (terminoActual) {
+    buscarProductos();
+  } else {
+    cargarProductos();
+  }
 }
 
-function mostrarProductos(productos) {
+function mostrarProductos(productos, mostrarEliminar = false) {
   lista.innerHTML = '';
   if (productos.length === 0) {
     const li = document.createElement('li');
@@ -27,23 +32,27 @@ function mostrarProductos(productos) {
   }
   productos.forEach(p => {
     const li = document.createElement('li');
-    li.textContent = `${p.id} - ${p.nombre}: $${p.precio}` + (p.categoria ? ` (${p.categoria})` : '') + ' ';
+    li.textContent = `${p.id} - ${p.nombre}: $${p.precio}` + (p.categoria ? ` (${p.categoria})` : '');
 
-    const btnEliminar = document.createElement('button');
-    btnEliminar.type = 'button';
-    btnEliminar.textContent = 'Eliminar';
-    btnEliminar.addEventListener('click', () => eliminarProducto(p.id));
+    if (mostrarEliminar) {
+      const btnEliminar = document.createElement('button');
+      btnEliminar.type = 'button';
+      btnEliminar.textContent = 'Eliminar';
+      btnEliminar.addEventListener('click', () => eliminarProducto(p.id));
 
-    li.appendChild(btnEliminar);
+      li.appendChild(document.createTextNode(' '));
+      li.appendChild(btnEliminar);
+    }
+
     lista.appendChild(li);
   });
 }
 
-// GET: obtiene y muestra los productos
+// GET: obtiene y muestra todos los productos (sin botón Eliminar)
 async function cargarProductos() {
   const respuesta = await fetch('/productos');
   const productos = await respuesta.json();
-  mostrarProductos(productos);
+  mostrarProductos(productos, false);
 }
 
 // GET: busca productos por nombre usando req.query
@@ -58,7 +67,7 @@ async function buscarProductos() {
     alert(datos.error || 'Error al buscar');
     return;
   }
-  mostrarProductos(datos);
+  mostrarProductos(datos, true);
 }
 
 btnBuscar.addEventListener('click', buscarProductos);
