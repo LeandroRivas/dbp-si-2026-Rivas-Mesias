@@ -1,0 +1,12 @@
+{
+  "name": "clase13-ubicacion",
+  "version": "1.0.0",
+  "description": "Laboratorio 13: ¿Dónde estoy? - Geolocalización y mapa interactivo con Leaflet (UTM)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
