@@ -14,15 +14,3 @@ clase13-ubicacion/
     ├── estilos.css
     └── app.js
 ```
-
-## Cómo ejecutarlo
-1. Abre una terminal dentro de la carpeta `clase13-ubicacion`.
-2. Instala Express:
-   ```bash
-   npm install
-   ```
-3. Inicia el servidor:
-   ```bash
-   node server.js
-   ```
-4. Abre tu navegador (Chrome o Edge) en: `http://localhost:3000`
